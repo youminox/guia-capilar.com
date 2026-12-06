@@ -660,6 +660,237 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
     queryES: "Wet Brush Cepillo Desenredante Toalla Microfibra Pelo",
     ctaLabel: "Ver Cepillos Antirotura y Microfibra en Amazon",
   },
+  DYSON_SUPERSONIC_NURAL: {
+    id: "dyson-supersonic-nural",
+    badge: "💨 Secador Inteligente con Sensor de Calor",
+    title: "Dyson Supersonic Nural Hair Dryer — Control Térmico para Cabello Decolorado",
+    subtitle: "Ajusta automáticamente la temperatura cerca del cuero cabelludo y protege la cutícula teñida frente al calor excesivo.",
+    features: [
+      "Sensor de distancia Nural que reduce el daño térmico en raíces y mechas",
+      "Flujo de aire de alta velocidad para secar en menos minutos",
+      "Incluye accesorios magnéticos incluido difusor y boquilla concentradora",
+    ],
+    categoryType: "hair-accessory",
+    specs: {
+      hairType: "Decolorado / Teñido / Porosidad Alta",
+      howToUse: "Velocidad media + temperatura baja/media",
+      costPerUse: "Amortizable a 3-5 años de uso diario",
+      yieldCount: "Más de 1,500 secados",
+    },
+    queryUS: "Dyson Supersonic Nural Hair Dryer",
+    queryES: "Dyson Supersonic Secador Pelo",
+    ctaLabel: "Ver Dyson Supersonic en Amazon",
+  },
+  SHARK_SPEEDSTYLE: {
+    id: "shark-speedstyle-pro",
+    badge: "⚡ Alternativa Calidad-Precio a Dyson",
+    title: "Shark SpeedStyle Pro High-Velocity Hair Dryer — Secado Rápido Sin Daño por Calor",
+    subtitle: "Mide y regula la temperatura 1,000 veces por segundo para evitar superar los 110 °C sobre hebras frágiles.",
+    features: [
+      "Control térmico inteligente IQ que protege el pigmento del tinte",
+      "Peso ultraligero con accesorios para liso, volumen y rizos",
+      "Excelente relación calidad-precio frente a secadores de gama ultra lujo",
+    ],
+    categoryType: "hair-accessory",
+    specs: {
+      hairType: "Todo tipo / Mechas Balayage / Fino",
+      howToUse: "Secar al 80% con boquilla hacia abajo",
+      costPerUse: "Menor costo de amortización por secado",
+      yieldCount: "Más de 1,200 secados",
+    },
+    queryUS: "Shark SpeedStyle Pro Hair Dryer",
+    queryES: "Shark SpeedStyle Secador Pelo",
+    ctaLabel: "Ver Shark SpeedStyle en Amazon",
+  },
+  GHD_PLATINUM_PLUS: {
+    id: "ghd-platinum-plus",
+    badge: "🔥 Plancha Predictiva a 185 °C Constantes",
+    title: "ghd Platinum+ Styler 1-inch — Plancha Cerámica Inteligente Anti-Rotura",
+    subtitle: "Mantiene 185 °C estables en toda la placa sin picos térmicos que quemen las puntas decoloradas.",
+    features: [
+      "Tecnología predictiva que lee el grosor de la mecha 250 veces por segundo",
+      "Bisagra wishbone para alinear las placas con menor tensión mecánica",
+      "Compatible con pasadas únicas rápidas tras protector térmico",
+    ],
+    categoryType: "hair-accessory",
+    specs: {
+      hairType: "Teñido / Decolorado / Ondulado",
+      howToUse: "1 pasada lenta tras protector 450 °F",
+      costPerUse: "Larga vida útil con uso moderado",
+      yieldCount: "Uso prolongado multianual",
+    },
+    queryUS: "ghd Platinum+ Styler 1 inch Flat Iron",
+    queryES: "ghd Platinum+ Plancha de Pelo",
+    ctaLabel: "Ver ghd Platinum+ en Amazon",
+  },
+  MULBERRY_SILK_PILLOWCASE: {
+    id: "mulberry-silk-pillowcase-22-momme",
+    badge: "🌙 Cero Fricción Nocturna · Seda 22 Momme",
+    title: "Funda de Almohada 100% Seda Mulberry 22 Momme — Protección Anti-Frizz y Puntas Abiertas",
+    subtitle: "Evita que el algodón convencional absorba tus tratamientos nocturnos y parta las puntas decoloradas mientras duermes.",
+    features: [
+      "Seda Mulberry grado 6A de 22 momme certificada OEKO-TEX",
+      "Reduce drásticamente la fricción, el frizz matutino y los nudos en la nuca",
+      "Mantiene la hidratación natural del cabello y prolonga el peinado",
+    ],
+    categoryType: "hair-accessory",
+    specs: {
+      hairType: "Decolorado / Rizado / Fino y Frágil",
+      howToUse: "Uso nocturno diario lavando en frío",
+      costPerUse: "Menos de $0.05 por noche al año",
+      yieldCount: "Más de 700 noches de uso",
+    },
+    queryUS: "100% Mulberry Silk Pillowcase 22 Momme Hair",
+    queryES: "Funda Almohada Seda Mulberry 22 Momme Pelo",
+    ctaLabel: "Ver Funda de Seda 22 Momme en Amazon",
+  },
+  THE_ORDINARY_MULTI_PEPTIDE: {
+    id: "the-ordinary-multi-peptide-serum",
+    badge: "🧬 Top Densidad Capilar · Costo/ml Imbatible",
+    title: "The Ordinary Multi-Peptide Serum for Hair Density (60 ml) — Péptidos y Cafeína",
+    subtitle: "Sérum concentrado base agua con Redensyl, Procapil, Capixyl y cafeína para mejorar la densidad sin engrasar la raíz.",
+    features: [
+      "Fórmula acuosa ultraligera que no arrastra el tinte ni apelmaza el pelo fino",
+      "Combina complejos peptídicos patentados con cafeína al 1%",
+      "Uno de los tratamientos densificadores con mejor costo por mililitro en Amazon",
+    ],
+    categoryType: "hair-oil-serum",
+    specs: {
+      hairType: "Afinamiento / Efluvio / Cuero Cabelludo",
+      howToUse: "Unas gotas por la noche sin aclarar",
+      costPerUse: "Alto rendimiento concentrado por envase",
+      yieldCount: "45 a 60 aplicaciones (60 ml)",
+    },
+    queryUS: "The Ordinary Multi-Peptide Serum for Hair Density 60ml",
+    queryES: "The Ordinary Multi-Peptide Serum Pelo",
+    ctaLabel: "Ver The Ordinary Hair Serum en Amazon",
+  },
+  MIELLE_ROSEMARY_MINT: {
+    id: "mielle-rosemary-mint-scalp-oil",
+    badge: "🌿 #1 Aceite Pre-Lavado con Romero y Biotina",
+    title: "Mielle Rosemary Mint Scalp & Hair Strengthening Oil (59 ml) — Masaje Folicular",
+    subtitle: "Aceite ligero de romero, menta y aceites portadores diseñado para masaje pre-lavado y sellado ocasional de puntas.",
+    features: [
+      "Enriquecido con aceite esencial de romero, menta y biotina",
+      "Ideal como pre-poo suave en el cuero cabelludo 30 minutos antes del champú",
+      "Rinde decenas de masajes foliculares gracias a su gotero de precisión",
+    ],
+    categoryType: "hair-oil-serum",
+    specs: {
+      hairType: "Cuero Cabelludo Seco o Normal / Puntas",
+      howToUse: "Masajear pre-lavado 20-30 min y lavar",
+      costPerUse: "Alto rendimiento concentrado por envase",
+      yieldCount: "30 a 45 aplicaciones (59 ml)",
+    },
+    queryUS: "Mielle Rosemary Mint Scalp and Hair Strengthening Oil",
+    queryES: "Mielle Rosemary Mint Aceite Romero Pelo",
+    ctaLabel: "Ver Mielle Rosemary Mint Oil en Amazon",
+  },
+  OUAI_DETOX_SHAMPOO: {
+    id: "ouai-detox-shampoo",
+    badge: "🧼 Quelante Suave con Vinagre de Manzana",
+    title: "OUAI Detox Shampoo (300 ml) — Limpieza Profunda de Agua Dura y Residuos",
+    subtitle: "Elimina acumulación de minerales, siliconas y champú en seco con vinagre de sidra de manzana y queratina hidrolizada.",
+    features: [
+      "Despeja el cuero cabelludo antes de aplicar K18 u otros tratamientos moleculares",
+      "Fórmula concentrada que requiere poca cantidad por lavado quincenal",
+      "Aroma fresco de salón sin dejar sensación pajiza",
+    ],
+    categoryType: "shampoo-toner",
+    specs: {
+      hairType: "Todo tipo con residuos / Agua Dura",
+      howToUse: "1 vez cada 10-15 días en raíz",
+      costPerUse: "Alto rendimiento concentrado por envase",
+      yieldCount: "35 a 45 lavados detox",
+    },
+    queryUS: "OUAI Detox Shampoo Apple Cider Vinegar",
+    queryES: "OUAI Detox Shampoo Vinagre Manzana",
+    ctaLabel: "Ver OUAI Detox Shampoo en Amazon",
+  },
+  SHISEIDO_FINO_MASK: {
+    id: "shiseido-fino-premium-touch-mask",
+    badge: "🇯🇵 Viral J-Beauty · Brillo Espejo Económico",
+    title: "Shiseido Fino Premium Touch Hair Mask (230 g) — Mascarilla Japonesa con Jalea Real",
+    subtitle: "Concentrado japonés con extracto de jalea real, PCA y siliconas amino-funcionales para suavidad extrema y bajo costo por uso.",
+    features: [
+      "Desenreda de inmediato las puntas ásperas o decoloradas en 3-5 minutos",
+      "Tarro generoso de 230 g con excelente rendimiento por aplicación",
+      "Ideal en porosidad media a alta o cabello grueso",
+    ],
+    categoryType: "hair-mask",
+    specs: {
+      hairType: "Porosidad Media-Alta / Grueso / Teñido",
+      howToUse: "5 min en medios y puntas escurridos",
+      costPerUse: "Muy bajo costo por aplicación (230 g)",
+      yieldCount: "22 a 30 aplicaciones",
+    },
+    queryUS: "Shiseido Fino Premium Touch Hair Mask 230g",
+    queryES: "Shiseido Fino Premium Touch Mascarilla 230g",
+    ctaLabel: "Ver Shiseido Fino Mask en Amazon",
+  },
+  SHISEIDO_TSUBAKI_MASK: {
+    id: "shiseido-tsubaki-premium-ex-mask",
+    badge: "🌺 Camelia Japonesa · 0 Segundos de Espera",
+    title: "Shiseido Tsubaki Premium EX Repair Mask (180 g) — Nutrición Rápida en Ducha",
+    subtitle: "Fórmula japonesa con aceite de camelia y tecnología de penetración inmediata para sellar la cutícula sin esperas largas.",
+    features: [
+      "Aporta nutrición lipídica equilibrada sin esperar 15 minutos bajo el agua",
+      "Excelente opción para cabello teñido seco o con tendencia al frizz",
+      "Textura rica fácil de emulsionar con agua tibia",
+    ],
+    categoryType: "hair-mask",
+    specs: {
+      hairType: "Seco / Teñido / Porosidad Media",
+      howToUse: "Aplicar en puntas y aclarar (0-3 min)",
+      costPerUse: "Bajo costo por aplicación",
+      yieldCount: "18 a 24 aplicaciones",
+    },
+    queryUS: "Shiseido Tsubaki Premium EX Repair Mask",
+    queryES: "Shiseido Tsubaki Premium Repair Mask",
+    ctaLabel: "Ver Shiseido Tsubaki Mask en Amazon",
+  },
+  AVEDA_BOTANICAL_REPAIR: {
+    id: "aveda-botanical-repair-masque",
+    badge: "🌱 Reparación Vegetal 3 Capas",
+    title: "Aveda Botanical Repair Intensive Strengthening Masque — Versión Light & Rich",
+    subtitle: "Tratamiento botánico vegano que refuerza enlaces internos, cutícula y capa lipídica externa sin siliconas pesadas.",
+    features: [
+      "Disponible en versión Light (pelo fino) y Rich (pelo grueso o muy poroso)",
+      "Fórmula de origen vegetal segura para coloraciones recientes",
+      "Aroma botánico y desenredado instantáneo en ducha",
+    ],
+    categoryType: "bond-builder",
+    specs: {
+      hairType: "Teñido / Fino (Light) o Grueso (Rich)",
+      howToUse: "2 a 5 min post-champú semanal",
+      costPerUse: "Rendimiento concentrado de salón",
+      yieldCount: "15 a 22 aplicaciones",
+    },
+    queryUS: "Aveda Botanical Repair Intensive Strengthening Masque",
+    queryES: "Aveda Botanical Repair Mascarilla",
+    ctaLabel: "Ver Aveda Botanical Repair en Amazon",
+  },
+  SHEAMOISTURE_MANUKA_MASK: {
+    id: "sheamoisture-manuka-honey-masque",
+    badge: "🍯 Nutrición Intensa Rizos 3B–4C",
+    title: "SheaMoisture Manuka Honey & Mafura Oil Intensive Hydration Masque — Método Curly",
+    subtitle: "Mascarilla ultra rica con miel de manuka, aceite de mafura y manteca de karité para rizos teñidos muy secos.",
+    features: [
+      "Sin sulfatos, parabenos ni aceites minerales; compatible con Método Curly",
+      "Devuelve elasticidad a patrones 3B, 3C y 4A-4C con alta porosidad",
+      "Tarro grande de 340 g de alto rendimiento",
+    ],
+    categoryType: "hair-mask",
+    specs: {
+      hairType: "Rizado 3B–4C / Afro / Muy Poroso",
+      howToUse: "10 a 15 min con gorro o vapor",
+      costPerUse: "Muy económico por gramo (340 g)",
+      yieldCount: "20 a 30 aplicaciones",
+    },
+    queryUS: "SheaMoisture Manuka Honey and Mafura Oil Intensive Hydration Masque",
+    queryES: "SheaMoisture Manuka Honey Mascarilla Rizos",
+    ctaLabel: "Ver SheaMoisture Manuka Honey en Amazon",
+  },
 };
 
 /**
@@ -885,6 +1116,107 @@ export function getContextualAmazonProducts(
         CATALOG.BRIOGEO_DONT_DESPAIR,
       ],
       vsCompetitor: CATALOG.LIVING_PROOF_TRIPLE_BOND,
+    };
+  }
+
+  // 10.5 Herramientas térmicas, secadores, planchas, seda, cepillos
+  if (
+    category === "herramientas-termicas-y-accesorios" ||
+    text.includes("dyson") ||
+    text.includes("shark") ||
+    text.includes("ghd") ||
+    text.includes("steampod") ||
+    text.includes("seda") ||
+    text.includes("saten") ||
+    text.includes("gorro-termico") ||
+    text.includes("difusor") ||
+    text.includes("tenaza") ||
+    text.includes("cepillo")
+  ) {
+    return {
+      sectionTitle: "Herramientas Térmicas Inteligentes y Accesorios Sin Fricción en Amazon",
+      sectionSubtitle:
+        "Reduce la rotura térmica y mecánica eligiendo control digital de calor y seda Mulberry 22 momme.",
+      products: [
+        CATALOG.SHARK_SPEEDSTYLE,
+        CATALOG.GHD_PLATINUM_PLUS,
+        CATALOG.MULBERRY_SILK_PILLOWCASE,
+      ],
+      vsCompetitor: CATALOG.DYSON_SUPERSONIC_NURAL,
+    };
+  }
+
+  // 10.6 Salud del cuero cabelludo, exfoliantes, caída, romero, péptidos
+  if (
+    category === "salud-del-cuero-cabelludo-y-caida" ||
+    text.includes("cuero-cabelludo") ||
+    text.includes("caida") ||
+    text.includes("efluvio") ||
+    text.includes("peptido") ||
+    text.includes("ordinary") ||
+    text.includes("mielle") ||
+    text.includes("romero") ||
+    text.includes("vegamour") ||
+    text.includes("nioxin") ||
+    text.includes("nutrafol") ||
+    text.includes("ouai")
+  ) {
+    return {
+      sectionTitle: "Tratamientos de Cuero Cabelludo, Péptidos y Detox Folicular en Amazon",
+      sectionSubtitle:
+        "Fórmulas ligeras que limpian el folículo y apoyan la densidad sin arrastrar el color de tus medios.",
+      products: [
+        CATALOG.THE_ORDINARY_MULTI_PEPTIDE,
+        CATALOG.MIELLE_ROSEMARY_MINT,
+        CATALOG.OUAI_DETOX_SHAMPOO,
+      ],
+      vsCompetitor: CATALOG.THE_ORDINARY_MULTI_PEPTIDE,
+    };
+  }
+
+  // 10.7 Alisados, keratina, taninoplastia y mantenimiento salón
+  if (
+    category === "alisados-keratina-y-tratamientos-de-salon" ||
+    text.includes("taninoplastia") ||
+    text.includes("nanoplastia") ||
+    text.includes("keratina") ||
+    text.includes("botox-capilar") ||
+    text.includes("alisado")
+  ) {
+    return {
+      sectionTitle: "Mantenimiento Post-Alisado, Sin Sulfatos y Reparación Molecular en Amazon",
+      sectionSubtitle:
+        "Prolonga la suavidad de tu keratina o nanoplastia protegiendo los puentes disulfuro.",
+      products: [
+        CATALOG.PUREOLOGY_HYDRATE_SHAMPOO,
+        CATALOG.K18_MASK_50ML,
+        CATALOG.COLOR_WOW_DREAM_COAT,
+      ],
+      vsCompetitor: CATALOG.OLAPLEX_NO_3,
+    };
+  }
+
+  // 10.8 Cabello rizado (Curly), canas y mascarillas japonesas
+  if (
+    category === "cabello-rizado-canas-y-etapas" ||
+    text.includes("curly") ||
+    text.includes("rizo") ||
+    text.includes("cana") ||
+    text.includes("fino-premium") ||
+    text.includes("tsubaki") ||
+    text.includes("sheamoisture") ||
+    text.includes("aveda")
+  ) {
+    return {
+      sectionTitle: "Mascarillas y Cuidados Especializados para Rizos, Canas y Nutrición en Amazon",
+      sectionSubtitle:
+        "Opciones probadas para definir rizos teñidos, suavizar canas y nutrir sin apelmazar.",
+      products: [
+        CATALOG.SHEAMOISTURE_MANUKA_MASK,
+        CATALOG.SHISEIDO_FINO_MASK,
+        CATALOG.AVEDA_BOTANICAL_REPAIR,
+      ],
+      vsCompetitor: CATALOG.SHISEIDO_TSUBAKI_MASK,
     };
   }
 

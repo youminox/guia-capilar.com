@@ -122,6 +122,10 @@ export default function AmazonAffiliateBox({
         aria-label="Veredicto capilar, costo por aplicación y oferta en Amazon"
         className="my-8 rounded-3xl border-2 border-[#b85d3b]/45 bg-gradient-to-br from-[#faf7f4] via-white to-[#fef3d6]/60 p-5 sm:p-7 shadow-[0_20px_50px_-28px_rgba(141,61,32,0.35)]"
       >
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-500/20 px-3 py-1 text-xs font-extrabold text-amber-950 border border-amber-400/50">
+            {primaryProduct.badge}
+          </span>
           <div className="inline-flex items-center gap-1 rounded-full bg-white border border-[var(--line)] px-2.5 py-1 text-[11px] font-bold text-slate-600">
             <span>Tienda Amazon:</span>
             <button
@@ -250,6 +254,18 @@ export default function AmazonAffiliateBox({
           </div>
         </div>
 
+        <div className="mt-5 grid gap-4 md:grid-cols-2">
+          {contenders.map((prod, idx) => {
+            const url = buildAmazonUrl(prod, region);
+            return (
+              <div
+                key={prod.id}
+                className="flex flex-col justify-between rounded-2xl border border-white/15 bg-white/5 p-5"
+              >
+                <div>
+                  <span className="inline-flex items-center gap-1 rounded-full bg-amber-400/20 px-2.5 py-0.5 text-[11px] font-bold text-amber-200">
+                    {prod.badge}
+                  </span>
                   <h3 className="mt-3 font-display text-lg font-extrabold text-white leading-snug">
                     {prod.title}
                   </h3>
@@ -338,6 +354,16 @@ export default function AmazonAffiliateBox({
           </div>
         </div>
 
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div className="flex items-start gap-3">
+            <CategoryIcon type={primaryProduct.categoryType} />
+            <div>
+              <h3 className="font-display text-base sm:text-lg font-extrabold text-fxink leading-snug">
+                {primaryProduct.title}
+              </h3>
+              <p className="mt-1 text-xs text-[var(--muted)] leading-relaxed">
+                {primaryProduct.subtitle}
+              </p>
             </div>
           </div>
 
@@ -387,6 +413,18 @@ export default function AmazonAffiliateBox({
           </div>
         </div>
 
+        <div className="space-y-3">
+          {products.slice(0, 3).map((prod, idx) => {
+            const url = buildAmazonUrl(prod, region);
+            return (
+              <div
+                key={prod.id}
+                className="rounded-xl bg-white p-3.5 border border-slate-200/80 shadow-2xs"
+              >
+                <p className="text-[10px] font-bold text-amber-800">{prod.badge}</p>
+                <h4 className="mt-1 font-display text-xs font-extrabold text-fxink leading-snug">
+                  {prod.title}
+                </h4>
                 <a
                   href={url}
                   target="_blank"
@@ -513,7 +551,7 @@ export default function AmazonAffiliateBox({
                 </ul>
               </div>
 
-
+              <div className="mt-5">
                 <a
                   href={url}
                   target="_blank"

@@ -94,5 +94,37 @@
     "icon": "microscope",
     "isTransactional": false,
     "description": "Química cosmética explicada fácil: cómo actúan el péptido sh-Oligopeptide-78, el Bis-Aminopropyl Diglycol Dimaleate, el ácido cítrico, la glicoamina, las siliconas inteligentes (amodimeticona), las ceramidas y el 18-MEA."
+  },
+  {
+    "slug": "herramientas-termicas-y-accesorios",
+    "name": "Herramientas Térmicas, Secadores y Accesorios de Seda",
+    "short": "Herramientas & Seda",
+    "icon": "flame",
+    "isTransactional": false,
+    "description": "Análisis técnicos de secadores iónicos (Dyson, Shark), planchas de vapor y cerámica (ghd, Steampod), cepillos desenredantes sin rotura, fundas de seda Mulberry 22 momme y gorros térmicos."
+  },
+  {
+    "slug": "salud-del-cuero-cabelludo-y-caida",
+    "name": "Salud del Cuero Cabelludo, Efluvio y Densidad",
+    "short": "Cuero Cabelludo",
+    "icon": "microscope",
+    "isTransactional": false,
+    "description": "Guías tricológicas sobre exfoliantes químicos (ácido salicílico y glicólico), efluvio telógeno, caída posparto y menopausia, serums densificadores con péptidos, aceite de romero y suplementos con evidencia."
+  },
+  {
+    "slug": "alisados-keratina-y-tratamientos-de-salon",
+    "name": "Alisados, Keratina, Bótox Capilar y Salón",
+    "short": "Alisados & Salón",
+    "icon": "sparkles",
+    "isTransactional": false,
+    "description": "Diferencias químicas entre keratina sin formol, taninoplastia, nanoplastia y bótox capilar, compatibilidad con decoloración y mechas balayage, prueba de mechón y mantenimiento sin sulfatos."
+  },
+  {
+    "slug": "cabello-rizado-canas-y-etapas",
+    "name": "Cabello Rizado (Curly), Canas y Etapas Especiales",
+    "short": "Rizos, Canas & Etapas",
+    "icon": "sliders",
+    "isTransactional": false,
+    "description": "Método Curly adaptado a cabello teñido o decolorado (patrones 2A–4C), transición a canas naturales sin tinte, cuidados seguros en embarazo y lactancia, y mantenimiento de extensiones y trenzas."
   }
 ]
