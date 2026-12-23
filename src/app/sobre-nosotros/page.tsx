@@ -9,7 +9,7 @@ import {
 } from "@/lib/content";
 
 export const metadata: Metadata = {
-  title: `Sobre Nosotros y Carlos Lingan Borja | ${SITE_NAME}`,
+  title: `Sobre Nosotros y Carlos Eden Lingan Borja | ${SITE_NAME}`,
   description: `Conoce la misión de ${SITE_NAME} (guia-capilar.com), fundado por ${LEGAL_OWNER} (${LEGAL_LOCATION} · ${LEGAL_EMAIL}), para elegir productos de cabello teñido o decolorado con criterio técnico.`,
   alternates: { canonical: `${SITE_URL}/sobre-nosotros/` },
 };

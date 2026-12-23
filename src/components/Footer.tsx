@@ -44,12 +44,19 @@ export default function Footer() {
               Ver Top 9 Amazon
             </Link>
           </div>
-          <div className="mt-6 rounded-2xl border border-white/10 bg-white/[0.04] p-4 text-xs text-white/70">
-            <p className="font-bold text-white">Titular y Contacto Oficial:</p>
+          <div className="mt-6 rounded-2xl border border-white/10 bg-white/[0.04] p-4 text-xs text-white/75">
+            <p className="font-bold text-white">Propiedad y Contacto Oficial:</p>
             <p className="mt-1">
-              <strong>{LEGAL_OWNER}</strong> · Domiciliado en {LEGAL_LOCATION}
+              Esta web es Propiedad de{" "}
+              <Link
+                href="/carlos-eden-lingan-borja/"
+                className="font-semibold text-fxlime underline decoration-fxlime/60 underline-offset-2 hover:text-white"
+              >
+                CARLOS EDEN LINGAN BORJA
+              </Link>
+              .
             </p>
-            <p className="mt-0.5">
+            <p className="mt-1">
               Email:{" "}
               <a
                 href={`mailto:${LEGAL_EMAIL}`}
@@ -91,13 +98,9 @@ export default function Footer() {
       <div className="wrap relative">
         <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-5 text-xs leading-relaxed text-white/65">
           <p>
-            <strong className="text-white/90">
-              Titular legal: {LEGAL_OWNER}, domiciliado en {LEGAL_LOCATION} ·
-              Contacto: {LEGAL_EMAIL}.
-            </strong>{" "}
             GuíaCapilar.com es un portal editorial independiente de análisis de
-            tricología cosmética y cuidado del cabello. En este sitio{" "}
-            {HAIRCARE_DISCLAIMER}.
+            tricología cosmética y cuidado del cabello domiciliado en{" "}
+            {LEGAL_LOCATION}. En este sitio {HAIRCARE_DISCLAIMER}.
           </p>
           <p className="mt-2">
             <strong className="text-white/90">
@@ -115,7 +118,7 @@ export default function Footer() {
       <div className="mt-8 border-t border-white/10">
         <div className="wrap flex flex-col gap-3 py-6 text-xs text-white/55 md:flex-row md:items-center md:justify-between">
           <p>
-            © 2026 guia-capilar.com · {LEGAL_OWNER} ({LEGAL_LOCATION}) ·{" "}
+            © 2026 guia-capilar.com · Todos los derechos reservados ·{" "}
             {LEGAL_EMAIL}
           </p>
           <nav className="flex flex-wrap gap-x-5 gap-y-2" aria-label="Legal">

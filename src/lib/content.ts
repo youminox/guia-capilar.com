@@ -5,11 +5,11 @@ import keywordMap from "@/data/keyword_map.json";
 
 export const SITE_URL = "https://guia-capilar.com";
 export const SITE_NAME = "Guía Capilar";
-export const LEGAL_OWNER = "CARLOS LINGAN BORJA";
+export const LEGAL_OWNER = "CARLOS EDEN LINGAN BORJA";
 export const LEGAL_LOCATION = "Lima, Perú";
 export const LEGAL_EMAIL = "info@charlielingan.com";
 export const LEGAL_LINE =
-  "Titular del sitio web: CARLOS LINGAN BORJA, domiciliado en Lima, Perú · Correo electrónico: info@charlielingan.com";
+  "Titular del sitio web: CARLOS EDEN LINGAN BORJA, domiciliado en Lima, Perú · Correo electrónico: info@charlielingan.com";
 export const HAIRCARE_DISCLAIMER =
   "las marcas comerciales mencionadas (K18 Biomimetic Hairscience, Olaplex, Redken, L’Oréal Professionnel, Kérastase, Color Wow, Elizavecca, Moroccanoil, Fanola, Pureology, Wella, entre otras) pertenecen a sus respectivos propietarios; este portal realiza análisis técnicos independientes con cálculo de costo por aplicación y participa en el Programa de Afiliados de Amazon";
 export const PUBLISHED = "2026-11-22";
@@ -177,7 +177,8 @@ export const organizationLd = {
 export const personLd = {
   "@type": "Person",
   "@id": `${SITE_URL}/#carlos`,
-  name: LEGAL_OWNER,
+  name: "Carlos Eden Lingan Borja",
+  alternateName: "Charlie Lingan",
   email: LEGAL_EMAIL,
   jobTitle: "Fundador & Editor Jefe de GuíaCapilar.com",
   address: {
@@ -185,5 +186,6 @@ export const personLd = {
     addressLocality: "Lima",
     addressCountry: "PE",
   },
-  url: `${SITE_URL}/sobre-nosotros/`,
+  url: "https://charlielingan.com",
+  sameAs: ["https://charlielingan.com"],
 };
